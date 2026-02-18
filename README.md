@@ -8,7 +8,7 @@ This module works with different namespaces. There are 3 different games made by
 
 For this assignment, define the values in a file called `fromsoft.cpp` for each variable and function in the 3 different namespaces: `DarkSouls`, `Bloodborne`, and `Elden Ring`. Use the GAME-TEMPLATE namespace in the comments of [fromsoft.h](fromsoft.h) as a guide for what needs to be defined in each namespace.
 
-When you finish defining them, the output from [main.cpp](main.cpp) should match the [ooutput_keyt](output_key.txt) file. You can pipe the output of your program with `./fs_game testout.txt` and then compare your output against the key output with the command `diff testout.txt output_key.txt`. If there are any difference it will show up at the lines that are different. For example: 
+When you finish defining them, the output from [main.cpp](main.cpp) should match the [output_key.txt](output_key.txt) file. You can pipe the output of your program with `./fs_game testout.txt` and then compare your output against the key output with the command `diff testout.txt output_key.txt`. If there are any difference it will show up at the lines that are different. For example: 
 ```
 17c17
 < You DIED...
