@@ -1,0 +1,27 @@
+=== DARK SOULS [PC] ===
+Title: Chosen Undead
+Currency: souls
+Save Point: Bonfire
+Current Amount: 300
+You defeated the Asylum Demon!
+You gained 2300 souls
+You kneel at the Bonfire. Estus restored.
+
+=== BLOODBORNE [PC] ===
+Title: Hunter (Paleblood)
+Currency: blood echoes
+Save Point: Lantern
+Current Amount: 400
+You defeated the Cleric Beast!
+You gained 4400 blood echoes
+You awaken at a Lantern. The hunt continues...
+
+=== ELDEN RING [PC] ===
+Title: Tarnished
+Currency: runes
+Save Point: Site of Grace
+Current Amount: 500
+You defeated Margit, the Fell Omen!
+You gained 12500 runes
+You rest at the Site of Grace.
+
