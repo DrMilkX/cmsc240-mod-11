@@ -27,11 +27,11 @@ Otherwise if nothing is returned, it's perfect!
 
 [1pt] - No errors from code
 
-[1pt] - All namespace variables are defined and assigned in [fromsoft.cpp](fromsoft.cpp)
+[2pt] - All namespace variables are defined and assigned in [fromsoft.cpp](fromsoft.cpp)
 
 [3pt] - All functions defined in fromsoft.h are implemented in [fromsoft.cpp](fromsoft.cpp)
 
 [5pt] - Output from running the code matches the [output_key.txt](output_key.txt) file exactly
 
 
-**12 points total**
+**13 points total**
